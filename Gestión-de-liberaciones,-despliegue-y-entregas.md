@@ -1,0 +1,1 @@
+Para el despliegue del proyecto se ha empleado Heroku para el despliegue en la nube y Docker para el despliegue en local.
