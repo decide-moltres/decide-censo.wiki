@@ -1,0 +1,1 @@
+Welcome to the decide-moltres-censo wiki!
