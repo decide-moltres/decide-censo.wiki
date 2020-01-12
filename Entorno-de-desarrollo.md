@@ -1,0 +1,1 @@
+El entorno de desarrollo empleado en nuestro proyecto es Visual Studio Code. El cual se ejecuta en una máquina virtual con Ubuntu 18.04 como sistema operativo.
