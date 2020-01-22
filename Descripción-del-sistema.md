@@ -23,3 +23,18 @@ Los módulos en los que se divide el sistema son los siguientes:
 * Visualizer (visualización): se trata del visualizador de datos. Es un frontend, donde con los resultados obtenidos, los representamos de forma visual (gráficas o tablas).
 
 * Store (almacenamiento): se encarga de almacenar los votos cifrados.
+
+**Cambios desarrollados para el módulo censo del proyecto**
+
+Estos son las mejoras o cambios que se han implementado para el módulo censo:
+
+**1. Exportación del censo en un excel:** se ha implementado la opción de exportar los datos de un censo a un archivo excel, en el cual se encuentran tres columnas, una con el id del censo otra con la votación y otra con los votantes que participan en dicha votación.
+
+**2. Importación del censo a partir de un excel:** también se ha desarrollado la opción de importar los datos de otros censos mediante un archivo excel.
+
+**3. Traducción de la web Decide al español:**
+
+**4. Mejora de la vista del historial de censo:**
+
+**5. Incluir varios votantes en un censo:**
+
