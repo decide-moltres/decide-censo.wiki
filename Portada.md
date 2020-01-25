@@ -8,11 +8,11 @@
 
 # Miembros del equipo:
 
-* Aguilar Hermoso, Gonzalo
-* Lucas Lozano, Jaime
-* Macías Zambrano, Antonio
-* Parra Serna, Juan
-* Sánchez Muñoz, Luis Manuel
+* Aguilar Hermoso, Gonzalo    10
+* Lucas Lozano, Jaime         10
+* Macías Zambrano, Antonio    10
+* Parra Serna, Juan           10
+* Sánchez Muñoz, Luis Manuel  10
 
 # Enlaces de interés:
 
