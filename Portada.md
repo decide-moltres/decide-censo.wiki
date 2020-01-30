@@ -17,6 +17,7 @@
 # Enlaces de interés:
 
 * Repositorio de código: https://github.com/decide-moltres/decide-censo
-* Sistema desplegado en Heroku: https://dashboard.heroku.com/apps/decide-moltres-censo
+* Sistema desplegado en Heroku: https://decide-moltres-censo.herokuapp.com
+* Heroku del equipo: https://dashboard.heroku.com/apps/decide-moltres-censo 
 * Sistema integrado con Travis: https://travis-ci.org/decide-moltres/decide-censo
 * Sistema integrado con Codacy: https://app.codacy.com/gh/decide-moltres/decide-censo
