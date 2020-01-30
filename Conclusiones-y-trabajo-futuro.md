@@ -7,3 +7,11 @@ Por otra parte, la coordinación con otros grupos nos ha enseña a trabajar con 
 En cuanto a las jornadas de la asignatura, dado que la mayoría de los miembros del equipo solo han acudido a las charlas y eventos y no han participado en la organización, desde este punto de vista, nos han resultado charlas interesantes y didácticas enfocadas en temas de actualidad, y cuyos ponentes han sabido transmitir correctamente el tema principal y han fomentado la participación de los oyentes. 
 
 Algunos aspectos a mejorar de la asignatura de cara a años posteriores, es que se echa en falta algunas prácticas referentes al aprendizaje de Python y Django, pues para aquellos miembros del equipo que desconocían estas tecnologías ha resultado algo complejo realizar determinadas mejoras para el proyecto hasta el punto de tener que realizar otras implementaciones en su lugar por falta de conocimientos.
+
+Algunas implementaciones que el equipo propone para futuros alumnos de la asignatura son:
+
+* Clonar censos: implementar la opción de clonar un censo con todos sus datos, su nombre, una descripción opcional, la votación a la cual pertenece y los votantes que participan en ella.
+
+* Random id: se trata de implementar un identificador random para complicar los ataques por id.
+
+* Traducciones: finalizar la traducciones al catalán, gallego y euskera para incluir las nuevas vistas del proyecto.
