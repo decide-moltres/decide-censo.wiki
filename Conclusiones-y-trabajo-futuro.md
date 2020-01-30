@@ -10,8 +10,12 @@ Algunos aspectos a mejorar de la asignatura de cara a años posteriores, es que 
 
 Algunas implementaciones que el equipo propone para futuros alumnos de la asignatura son:
 
-* Clonar censos: implementar la opción de clonar un censo con todos sus datos, su nombre, una descripción opcional, la votación a la cual pertenece y los votantes que participan en ella.
+* **Clonar censos:** implementar la opción de clonar un censo con todos sus datos, su nombre, una descripción opcional, la votación a la cual pertenece y los votantes que participan en ella.
 
-* Random id: se trata de implementar un identificador random para complicar los ataques por id.
+* **Random id:** se trata de implementar un identificador random para complicar los ataques por id.
 
-* Traducciones: finalizar la traducciones al catalán, gallego y euskera para incluir las nuevas vistas del proyecto.
+* **Traducciones:** finalizar la traducciones al catalán, gallego y euskera para incluir las nuevas vistas del proyecto. También se pueden implementar las traducciones correspondientes al bable, al aragonés y al valenciano que han quedado pendiente de realizar en este proyecto.
+
+* **Protección frente a ataque DDoS:** terminar la configuración para servidor Nginx para la protección frente a ataques DDoS que está en progreso.
+
+* **Corrector nombres ofensivos:** terminar la implementación de la función que identifica el nombre de los censos con nombres ofensivos y los modifica.
